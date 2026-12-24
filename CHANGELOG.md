@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- `npm run docker:deploy` builds and pushes the `linux/amd64` image only, using Docker's built-in builder. The published image no longer includes an `arm64` variant; build locally with `docker compose build` to run it on Apple Silicon
+
 ## [1.2.8] - 2026-09-29
 
 ### Changed
